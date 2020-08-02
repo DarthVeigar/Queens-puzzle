@@ -1,3 +1,5 @@
+package com.lucifer;
+
 public class QueensPuzzle {
 
     private boolean[][] board = null;

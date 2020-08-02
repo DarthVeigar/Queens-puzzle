@@ -1,3 +1,6 @@
+package com;
+
+import com.lucifer.QueensPuzzle;
 import org.junit.Test;
 
 import static org.junit.Assert.assertEquals;
